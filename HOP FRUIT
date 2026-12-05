@@ -1,4 +1,3 @@
--- hide.lat / lite / d7dbc76a3218fedf5ce73098
 local LO0o0Li=(getfenv and getfenv(1)) or _ENV or _G
 local lio01O10,Ij1o1o00lj=string.byte,string.char
 local function lILi00OI(liL0OOj0IO,ILjLlI01LL1i10)
